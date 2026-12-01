@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "date": "2026-12-03",
+    "time": "21:30",
+    "jackpot": 10000000,
+    "auto": true,
+    "label": "S$10M jackpot (est.) · big-jackpot draw",
+    "chip": "9:30pm draw",
+    "link": "/toto-snowball-cascade-draws.html"
+  }
+]
