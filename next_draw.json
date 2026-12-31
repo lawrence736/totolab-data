@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-12-31",
-    "none": true,
-    "note": "No regular Thursday draw: replaced by the New Year Draw on Fri 1 Jan 2027"
-  },
-  {
     "date": "2027-01-01",
     "time": "21:30",
     "jackpot": 5000000,
