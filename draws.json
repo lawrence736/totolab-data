@@ -1,5 +1,19 @@
 [
   {
+    "drawNo": 4248,
+    "date": "2027-01-01",
+    "numbers": [
+      1,
+      9,
+      23,
+      39,
+      41,
+      44
+    ],
+    "bonus": 38,
+    "prizePool": null
+  },
+  {
     "drawNo": 4247,
     "date": "2026-12-28",
     "numbers": [
